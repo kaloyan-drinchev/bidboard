@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stop wasting hours searching for RFPs. BidBoard uses AI to automatically find and match opportunities for your software company.">
+    <meta name="keywords" content="RFP software, RFI discovery, bid management, business development automation">
+    <title>BidBoard - Never Miss an RFP Again</title>
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="BidBoard - AI-Powered RFP Discovery">
+    <meta property="og:description" content="Stop searching for RFPs. Start winning. Join 500+ software companies on the waitlist.">
+    <meta property="og:type" content="website">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+            background: linear-gradient(135deg, 
+                #0f0c29 0%, 
+                #302b63 25%, 
+                #24243e 50%, 
+                #2b1555 70%, 
+                #1a1a2e 85%, 
+                #0a0a0a 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .eyebrow {
+            font-size: 0.875rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #ff6b35;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 700;
+            margin-bottom: 30px;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+            color: #b8b8b8;
+            margin-bottom: 50px;
+            line-height: 1.7;
+            max-width: 700px;
+        }
+
+        /* Email Form */
+        .email-form {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .email-input {
+            flex: 1;
+            min-width: 250px;
+            padding: 18px 24px;
+            font-size: 1rem;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.05);
+            color: #ffffff;
+            outline: none;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .email-input::placeholder {
+            color: #888;
+        }
+
+        .email-input:focus {
+            border-color: #ff6b35;
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.2);
+        }
+
+        .cta-button {
+            padding: 18px 40px;
+            font-size: 1rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, #ff6b35 0%, #ff4757 100%);
+            color: #ffffff;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(255, 107, 53, 0.6);
+        }
+
+        .cta-button:active {
+            transform: translateY(0);
+        }
+
+        .cta-button svg {
+            width: 20px;
+            height: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .cta-button:hover svg {
+            transform: translateX(5px);
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            padding: 20px;
+            background: rgba(16, 185, 129, 0.15);
+            border: 2px solid rgba(16, 185, 129, 0.5);
+            border-radius: 15px;
+            margin-top: 20px;
+            animation: slideIn 0.5s ease;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .success-message p {
+            color: #10b981;
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        /* Features */
+        .features {
+            margin-top: 80px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature {
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .feature:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 107, 53, 0.5);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .feature h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .feature p {
+            font-size: 0.95rem;
+            color: #b8b8b8;
+            line-height: 1.6;
+        }
+
+        /* Stats */
+        .stats {
+            margin-top: 60px;
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 107, 53, 0.08);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 107, 53, 0.3);
+        }
+
+        .stats-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #ff6b35;
+            margin-bottom: 10px;
+        }
+
+        .stats-text {
+            font-size: 1.1rem;
+            color: #b8b8b8;
+        }
+
+        /* Pricing Preview */
+        .pricing-preview {
+            margin-top: 80px;
+            text-align: center;
+        }
+
+        .pricing-preview h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .pricing-card {
+            padding: 40px 30px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .pricing-card:hover {
+            border-color: #ff6b35;
+            transform: translateY(-10px);
+        }
+
+        .pricing-card.featured {
+            background: rgba(255, 107, 53, 0.12);
+            border-color: #ff6b35;
+        }
+
+        .price-tag {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ff6b35;
+            margin: 20px 0;
+        }
+
+        .price-period {
+            font-size: 1rem;
+            color: #888;
+        }
+
+        .price-features {
+            list-style: none;
+            margin-top: 25px;
+            text-align: left;
+        }
+
+        .price-features li {
+            padding: 10px 0;
+            color: #b8b8b8;
+            font-size: 0.95rem;
+        }
+
+        .price-features li:before {
+            content: "✓ ";
+            color: #ff6b35;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 100px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 3rem;
+            }
+
+            .email-form {
+                flex-direction: column;
+            }
+
+            .email-input,
+            .cta-button {
+                width: 100%;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Loading state */
+        .cta-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .spinner {
+            display: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid rgba(0, 0, 0, 0.3);
+            border-top-color: #000;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        .cta-button.loading .spinner {
+            display: block;
+        }
+
+        .cta-button.loading svg {
+            display: none;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="eyebrow">AI-Powered RFP Discovery</div>
+        
+        <h1>BidBoard</h1>
+        
+        <p class="subtitle">
+            Stop wasting hours searching for RFPs. BidBoard automatically finds and matches software opportunities to your company profile. Save 10+ hours per week and never miss a deadline again.
+        </p>
+
+        <!-- Email Signup Form -->
+        <form class="email-form" id="signupForm">
+            <input 
+                type="email" 
+                class="email-input" 
+                id="emailInput"
+                placeholder="your@company.com" 
+                required
+            >
+            <button type="submit" class="cta-button" id="submitBtn">
+                <span>Join Waitlist</span>
+                <div class="spinner"></div>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </button>
+        </form>
+
+        <div class="success-message" id="successMessage">
+            <p>🎉 You're on the list! Check your email for confirmation. Early members get 50% off for 3 months.</p>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stats-number">500+</div>
+            <div class="stats-text">Software companies already on the waitlist</div>
+        </div>
+
+        <!-- Features -->
+        <div class="features">
+            <div class="feature">
+                <span class="feature-icon">🎯</span>
+                <h3>AI-Powered Matching</h3>
+                <p>Our AI automatically matches you with the most relevant RFPs based on your profile and expertise.</p>
+            </div>
+            
+            <div class="feature">
+                <span class="feature-icon">🔔</span>
+                <h3>Real-Time Alerts</h3>
+                <p>Get instant notifications when new opportunities match your criteria. Never miss a deadline.</p>
+            </div>
+            
+            <div class="feature">
+                <span class="feature-icon">📊</span>
+                <h3>Centralized Dashboard</h3>
+                <p>Track all opportunities, manage deadlines, and collaborate with your team in one place.</p>
+            </div>
+        </div>
+
+        <!-- Pricing Preview -->
+        <div class="pricing-preview">
+            <h2>Simple Pricing</h2>
+            
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price-tag">$49<span class="price-period">/mo</span></div>
+                    <ul class="price-features">
+                        <li>1 user</li>
+                        <li>Public RFP feeds</li>
+                        <li>Basic filtering</li>
+                        <li>Daily email alerts</li>
+                    </ul>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <h3>Pro</h3>
+                    <div class="price-tag">$99<span class="price-period">/mo</span></div>
+                    <ul class="price-features">
+                        <li>10 users</li>
+                        <li>AI-powered matching</li>
+                        <li>Real-time alerts</li>
+                        <li>Analytics & reporting</li>
+                    </ul>
+                </div>
+                
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price-tag">Custom</div>
+                    <ul class="price-features">
+                        <li>Unlimited users</li>
+                        <li>API access</li>
+                        <li>Custom integrations</li>
+                        <li>Dedicated support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2025 BidBoard. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.85rem;">Early access members get 50% off for the first 3 months</p>
+        </div>
+    </div>
+
+    <script>
+        // Form submission handler
+        const form = document.getElementById('signupForm');
+        const emailInput = document.getElementById('emailInput');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMessage = document.getElementById('successMessage');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const email = emailInput.value.trim();
+            
+            if (!email) return;
+
+            // Show loading state
+            submitBtn.classList.add('loading');
+            submitBtn.disabled = true;
+
+            // Simulate API call (replace with your actual backend)
+            try {
+                // Option 1: Send to Google Sheets (see instructions below)
+                // Option 2: Send to your backend API
+                // Option 3: Use a service like FormSpree, Basin.io, or EmailJS
+                
+                await sendToGoogleSheets(email);
+                
+                // Show success message
+                successMessage.classList.add('show');
+                emailInput.value = '';
+                
+                // Hide success message after 10 seconds
+                setTimeout(() => {
+                    successMessage.classList.remove('show');
+                }, 10000);
+                
+            } catch (error) {
+                alert('Oops! Something went wrong. Please try again.');
+                console.error('Error:', error);
+            } finally {
+                // Remove loading state
+                submitBtn.classList.remove('loading');
+                submitBtn.disabled = false;
+            }
+        });
+
+        // Google Sheets integration (replace with your details)
+        async function sendToGoogleSheets(email) {
+            // Replace this URL with your Google Apps Script Web App URL
+            const scriptURL = 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE';
+            
+            // Temporary: Just log to console
+            console.log('Email submitted:', email);
+            
+            // Simulate delay
+            await new Promise(resolve => setTimeout(resolve, 1000));
+            
+            // Uncomment this when you have your Google Apps Script URL
+            /*
+            const formData = new FormData();
+            formData.append('email', email);
+            formData.append('timestamp', new Date().toISOString());
+            
+            const response = await fetch(scriptURL, {
+                method: 'POST',
+                body: formData
+            });
+            
+            if (!response.ok) {
+                throw new Error('Network response was not ok');
+            }
+            */
+        }
+
+        // Alternative: Use FormSpree (free service)
+        // Just replace the function above with:
+        /*
+        async function sendToGoogleSheets(email) {
+            const response = await fetch('https://formspree.io/f/YOUR_FORM_ID', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ email: email })
+            });
+            
+            if (!response.ok) {
+                throw new Error('Submission failed');
+            }
+        }
+        */
+    </script>
+</body>
+</html>
+

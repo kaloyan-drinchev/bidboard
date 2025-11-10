@@ -1,0 +1,355 @@
+===================================
+BIDBOARD LANDING PAGE COPY
+Copy-paste this into your Carrd page
+===================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: HERO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Main Headline:
+Stop Searching for RFPs. Start Winning.
+
+Subheadline:
+BidBoard automatically finds and matches software RFPs to your company profile. Save 10+ hours per week and never miss another opportunity.
+
+Button Text:
+Join the Waitlist
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: PROBLEM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section Headline:
+Are You Losing Business Opportunities?
+
+Pain Point 1:
+🔍 Wasting Time
+Manually searching dozens of government and corporate portals takes 10-20 hours every week.
+
+Pain Point 2:
+😞 Missing Deadlines
+By the time you find relevant RFPs, the deadline has already passed or you don't have time to respond.
+
+Pain Point 3:
+📊 Disorganized Process
+Tracking opportunities across spreadsheets and emails means lost opportunities and duplicated work.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: SOLUTION / FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section Headline:
+Everything You Need in One Platform
+
+Feature 1:
+🎯 AI-Powered Matching
+Set your company profile once. Our AI automatically matches you with the most relevant RFPs based on your industry, size, and specialization.
+
+Feature 2:
+🔔 Real-Time Alerts
+Get instant notifications when new opportunities match your profile. Never miss a deadline again.
+
+Feature 3:
+📊 Centralized Dashboard
+Track all your opportunities, manage deadlines, and collaborate with your team in one beautiful dashboard.
+
+Feature 4:
+📈 Win More Bids
+Access analytics on bid success rates, market trends, and competitor activity to improve your proposals.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: HOW IT WORKS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section Headline:
+Get Started in 3 Simple Steps
+
+Step 1:
+Create Your Profile
+Tell us about your company, industries, and the types of projects you're looking for.
+
+Step 2:
+Get Matched
+Our AI scans thousands of sources and automatically matches relevant RFPs to your profile.
+
+Step 3:
+Win Business
+Review matches, track deadlines, and manage your entire bid process from one dashboard.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: PRICING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Section Headline:
+Simple, Transparent Pricing
+
+STARTER TIER:
+$49/month
+Perfect for solo founders and small teams
+
+• 1 user
+• Public RFP feeds
+• Basic filtering
+• Daily email alerts
+
+PRO TIER:
+$99/month
+For growing teams that need more
+
+• 10 users
+• AI-powered matching
+• Real-time notifications
+• Analytics & reporting
+
+ENTERPRISE TIER:
+Custom pricing
+For large organizations
+
+• Unlimited users
+• API access
+• Custom integrations
+• Dedicated support
+
+Small text below pricing:
+All plans include 14-day free trial. No credit card required.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: SOCIAL PROOF
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Headline:
+Join 500+ Software Companies
+
+Subtext:
+Companies from 15 countries are already on the waitlist.
+
+Alternative version (if you don't have numbers yet):
+Be Among the First to Access BidBoard
+
+Subtext:
+Join forward-thinking software companies preparing to transform their business development process.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: FINAL CTA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Headline:
+Ready to Stop Missing Opportunities?
+
+Subheadline:
+Join the waitlist and be the first to know when BidBoard launches. Early access members get 50% off for 3 months.
+
+Button Text:
+Claim Your Spot
+
+Alternative CTA:
+Get Early Access
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FORM FIELDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Field 1 (Required):
+Email Address
+
+Placeholder: your@company.com
+
+Field 2 (Optional):
+Company Name
+
+Placeholder: Your company
+
+Field 3 (Optional - Dropdown):
+Company Size
+
+Options:
+- 1-10 employees
+- 11-50 employees
+- 51-200 employees
+- 201-500 employees
+- 500+ employees
+
+Form Button Text:
+Join Waitlist
+
+Success Message:
+🎉 You're on the list! Check your email for confirmation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SEO METADATA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Page Title:
+BidBoard - Never Miss an RFP Again
+
+Meta Title:
+BidBoard - AI-Powered RFP Discovery for Software Companies
+
+Meta Description:
+Stop wasting hours searching for RFPs. BidBoard uses AI to automatically find and match opportunities for your software company. Join 500+ companies on the waitlist.
+
+Keywords:
+RFP software, RFI discovery, bid management, government contracts, software RFP, business development automation, proposal management
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOOTER (Optional)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+© 2025 BidBoard. All rights reserved.
+
+Links (if you want them):
+- Privacy Policy
+- Terms of Service
+- Contact: hello@bidboard.com
+
+Social Media (if you have accounts):
+- Twitter: @bidboard
+- LinkedIn: /company/bidboard
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BONUS: EMAIL FOLLOW-UP SEQUENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+EMAIL 1: Welcome (Immediately after signup)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Subject: Welcome to BidBoard! 🎉
+
+Hi [Name],
+
+Thanks for joining the BidBoard waitlist!
+
+You're now part of a growing community of 500+ software companies who are tired of wasting hours searching for RFPs.
+
+Here's what happens next:
+✅ We'll email you when BidBoard launches (targeting Q1 2026)
+✅ As an early supporter, you'll get 50% off for your first 3 months
+✅ You'll get exclusive updates on our progress
+
+Quick question: What's your biggest challenge with finding RFPs right now?
+Just hit reply and let me know - I read every response!
+
+Thanks,
+[Your Name]
+Founder, BidBoard
+
+P.S. Want to get even earlier access? Book a quick 15-minute chat with me and help shape BidBoard's features: [Calendar Link]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EMAIL 2: Value (Day 3)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Subject: 10 Sources for Finding Software RFPs (Free Resource)
+
+Hi [Name],
+
+While we're building BidBoard, I wanted to share something useful.
+
+I've compiled a list of the 10 best sources for finding software RFPs and RFIs:
+
+📋 Government Sources:
+1. SAM.gov (US Federal)
+2. TED (EU Tenders)
+3. [etc...]
+
+📋 Private Sector:
+6. Company career pages
+7. [etc...]
+
+[Link to Google Doc or blog post]
+
+This should help you in the meantime!
+
+Which sources do you currently use? Any hidden gems I should add to the list?
+
+[Your Name]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EMAIL 3: Feedback Request (Day 7)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Subject: Quick favor? (+ $25 Amazon gift card)
+
+Hi [Name],
+
+I'm personally interviewing software companies to make sure BidBoard solves real problems.
+
+Would you be open to a 30-minute call to discuss your RFP process?
+
+In exchange:
+• $25 Amazon gift card (as a thank you)
+• Shape BidBoard's features
+• Get lifetime 50% discount when we launch
+
+Interested? Book a time here: [Calendar Link]
+
+Or just reply with your availability!
+
+Thanks,
+[Your Name]
+
+P.S. No sales pitch, I promise. Just want to learn about your process!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EMAIL 4: Progress Update (Every 2 weeks)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Subject: BidBoard Update: [Feature] is complete! 🎉
+
+Hi [Name],
+
+Quick update on BidBoard's progress:
+
+✅ Completed: User authentication system
+✅ In Progress: Dashboard design
+🔜 Up Next: RFP matching algorithm
+
+Sneak peek: [Screenshot or GIF]
+
+We're still on track for Q1 2026 launch!
+
+Question for you: What's the #1 feature you want to see in BidBoard?
+Reply and let me know!
+
+[Your Name]
+
+P.S. The waitlist is now at 750+ companies. Your spot is secure! 🔒
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EMAIL 5: Launch! (Launch Day)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Subject: BidBoard is LIVE! Here's your 50% discount 🎉
+
+Hi [Name],
+
+The moment is finally here! BidBoard is officially live.
+
+As promised, here's your exclusive early supporter discount:
+
+🎁 Code: EARLY50
+💰 50% off for 3 months
+⏰ Valid until [Date]
+
+Start your free trial: [Link]
+
+What you can do right now:
+1. Set up your company profile (takes 2 minutes)
+2. Browse matched RFPs immediately
+3. Set up your custom alerts
+4. Invite your team
+
+Ready to stop missing opportunities?
+
+[CTA Button: Start Free Trial]
+
+Thanks for believing in BidBoard from day one!
+
+[Your Name]
+Founder, BidBoard
+
+P.S. Questions? Just reply to this email or book a demo: [Link]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF COPY DOCUMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Use this copy freely and modify as needed!
+Good luck with your launch! 🚀
+
